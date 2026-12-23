@@ -1,7 +1,8 @@
-# Weather Report [view_code](weather-report.py)<br>
-<b>---GENERAL---</b><br>
-In this project you can view,edit and add datas about weather. (Data are random).<br>
+# Weather Report <br>
 Data are in json-file [view_file](rdu-weather-history.json)<br>
+[view_code](weather-report.py)<br>
+<b>---INSTALLATION---</b><br>
+
 <b>---INFORMATION---</b><br>
 This program display several values(date,minimum temperature, maximum temperature, 
 precipitation,south-to-north water diversion,average daily wind speed) in entrys.<br>
