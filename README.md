@@ -2,7 +2,10 @@
 Data are in json-file [view_file](rdu-weather-history.json)<br>
 [view_code](weather-report.py)<br>
 <b>---INSTALLATION---</b><br>
-
+You must have Python Interpretator 3.0 or above [Download Python](https://www.python.org/downloads/release/python-3120/)
+1. Download files
+2. Place these files in the same directory
+3. Run python file
 <b>---INFORMATION---</b><br>
 This program display several values(date,minimum temperature, maximum temperature, 
 precipitation,south-to-north water diversion,average daily wind speed) in entrys.<br>
