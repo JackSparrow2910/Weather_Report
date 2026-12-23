@@ -4,7 +4,7 @@ Data are in json-file [view_file](rdu-weather-history.json)<br>
 <br>
 <b>---INSTALLATION---</b><br>
 <br>
-You must have Python Interpretator 3.0 or above [Download Python](https://www.python.org/downloads/release/python-3120/)
+You must have Python 3.0 or above [Download Python](https://www.python.org/downloads/release/python-3120/)
 1. Download files
 2. Place these files in the same directory
 3. Run python file
