@@ -1,12 +1,16 @@
 # Weather Report <br>
+You can see the main code [view_code](weather-report.py)<br>
 Data are in json-file [view_file](rdu-weather-history.json)<br>
-[view_code](weather-report.py)<br>
+<br>
 <b>---INSTALLATION---</b><br>
+<br>
 You must have Python Interpretator 3.0 or above [Download Python](https://www.python.org/downloads/release/python-3120/)
 1. Download files
 2. Place these files in the same directory
 3. Run python file
+<br>
 <b>---INFORMATION---</b><br>
+<br>
 This program display several values(date,minimum temperature, maximum temperature, 
 precipitation,south-to-north water diversion,average daily wind speed) in entrys.<br>
 There are buttons < and >, which allows viewing datas by each date.<br>
@@ -24,6 +28,8 @@ There is a button Statistics, where you can see minimum temperature graphics of 
 <img width="618" height="322" alt="Image" src="https://github.com/user-attachments/assets/e84aecf6-c75d-4b10-8df9-03e15cfd7ce0" />
 <br>
 Also after using the program, json-file is updated.<br>
+<br>
 <b>---USED---</b><br>
+<br>
 -Tkinter<br>
 -OOP<br>
